@@ -1,0 +1,15 @@
+name: blockRepair
+version: '1.0-SNAPSHOT'
+main: blocksky.cloud.blockRepair.main
+api-version: '1.21'
+authors: [ BlockSkY ]
+commands:
+  repair:
+    description: Naprawia itemy gracza
+    usage: /repair [hand/all] [gracz]
+    permission: blockRepair.repair
+
+permissions:
+  blockRepair.repair:
+    description: Pozwala na naprawianie itemow
+    default: op
